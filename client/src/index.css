@@ -1,0 +1,13 @@
+.board-row { 
+  display: flex;
+}
+
+.square {
+
+  min-width: 64px;
+  max-width: 64px;
+  min-height: 64px;
+  max-height: 64px;
+
+  background-color:#fff;
+}
